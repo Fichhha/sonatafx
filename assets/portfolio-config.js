@@ -8,7 +8,7 @@ window.SONATAFX = {
   telegram: '@waqsn',
   kwork: 'https://kwork.ru/user/sonatafx',
   youtube: 'https://youtube.com/@sonata_fx',
-  replyTime: '', // Например, срок в родительном падеже. Пусто — строка скрыта.
+  replyTime: 'дня', // Например, срок в родительном падеже. Пусто — строка скрыта.
   avatar: 'assets/avatar.webp', // Необязательно: при отсутствии файла остаётся фирменный знак.
   // Только дословные отзывы, переданные владельцем: { name, date, order, text, rating }.
   // Дата необязательна. Первые четыре показываются сразу; остальные — по кнопке.
