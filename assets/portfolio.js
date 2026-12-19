@@ -50,6 +50,7 @@
     if (r.rating != null && r.rating !== '') card.append(el('span', 'Оценка: ' + r.rating, 'review-rating'));
     card.hidden = i >= 4; reviewList.append(card);
   });
+  q('#reviews').hidden = !reviews.length;
   reviewList.hidden = !reviews.length; reviewToggle.hidden = reviews.length <= 4;
   reviewToggle.addEventListener('click', () => {
     const expanded = reviewToggle.getAttribute('aria-expanded') !== 'true';
